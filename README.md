@@ -7,8 +7,8 @@ I'm a software developer and computer science student from Kolkata, India. I foc
   <summary><em>Links don't work?</em></summary>
   It is totally possible that the domain has expired on me! Check the actual deployments here:<br/>
   <ul>
-    <li>Portfolio: <a href="https://dgdev.vercel.app">https://dgdev.vercel.app</a></li>
-    <li>Blog: <a href="https://dgdev.vercel.app/blog">https://dgdev.vercel.app/blog</a></li>
+    <li>Portfolio: <a href="https://w3dg.github.io">https://w3dg.github.io</a></li>
+    <li>Blog: <a href="https://w3dg.github.io/posts">https://w3dg.github.io/posts</a></li>
   </ul>
 </details>
 
