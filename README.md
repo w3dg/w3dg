@@ -1,4 +1,4 @@
-I'm a software developer and computer science student from Kolkata, India. I focus on building tools, automating workflows, and exploring code and creativity.
+I'm a software developer from Kolkata, currently based in Bengaluru, IN. I focus on building tools, automating workflows, making an impact and exploring code and creativity.
 
 - Portfolio: [https://dgdev.fyi](https://dgdev.fyi)
 - Blog: [https://dgdev.fyi/posts](https://dgdev.fyi/posts)
@@ -16,7 +16,11 @@ I also have a [public wiki](https://wiki.dgdev.fyi) where I share technical note
 
 ### Languages & Tools
 
-JavaScript, TypeScript, Go, Python, React, Next.js, Shell, PostgreSQL, Docker
+![Kubuntu](https://img.shields.io/badge/kubuntu-0064ff?style=for-the-badge&logo=kubuntu&logoColor=white)
+![Zed](https://img.shields.io/badge/Zed-101010?style=for-the-badge&logo=zedindustries&logoColor=white)
+![Ghostty](https://img.shields.io/badge/Ghostty-16161a?style=for-the-badge&logo=iterm2&logoColor=white)
+
+JavaScript, TypeScript, Go, Java, Python, React, Bash, PostgreSQL, Docker
 
 ### Connect
 
